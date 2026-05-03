@@ -47,23 +47,26 @@ heart-disease-detection/
 
 ## ⚙️ Installation
 1. Clone the repository:
-
-> git clone https://github.com/your-username/heart-disease-detection.git
+```
+ git clone https://github.com/your-username/heart-disease-detection.git
+```
 cd heart-disease-detection
 
 2. Install dependencies:
-> pip install -r requirements.txt
-
+```
+pip install -r requirements.txt
+```
 ## ▶️ Usage
 
 1. Run the model:
-
-> python main.py
-
+```
+ python main.py
+```
 
 2. Or launch web app:
-
-> streamlit run app.py
+```
+ streamlit run app.py
+```
 
 ## 🤖 Machine Learning Models Used
 - Logistic Regression
